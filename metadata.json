@@ -1,0 +1,7 @@
+{
+  "name": "Find your business",
+  "description": "An application to identify potential business opportunities by analyzing population density and the distribution of existing services in a specific area. It suggests needed businesses based on geographical gaps and demographic data.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-900 text-white font-sans;
+}
+
+.leaflet-container {
+    background-color: #1f2937; /* bg-gray-800 */
+}
